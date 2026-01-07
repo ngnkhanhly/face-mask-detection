@@ -1,0 +1,11 @@
+backbone: ResNet50V2
+batch_size: 64
+epochs: 50
+fine_tune: false
+image_size:
+- 224
+- 224
+learning_rate: 0.0001
+model_type: transfer
+seed: 42
+use_augmentation: true

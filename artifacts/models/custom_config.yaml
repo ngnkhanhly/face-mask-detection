@@ -1,0 +1,10 @@
+batch_size: 64
+epochs: 50
+fine_tune: false
+image_size:
+- 96
+- 96
+learning_rate: 0.001
+model_type: custom
+seed: 42
+use_augmentation: false
