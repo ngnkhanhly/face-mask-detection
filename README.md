@@ -1,5 +1,3 @@
----
-
 # 😷 Face Mask Detection System using Deep Learning
 
 ## 📌 Overview
@@ -18,7 +16,6 @@ The project explores two modeling approaches and evaluates their suitability for
 
 The focus is not only on accuracy, but also on **robust evaluation, error analysis, and model selection trade-offs**.
 
----
 
 ## 🎯 Objectives
 
